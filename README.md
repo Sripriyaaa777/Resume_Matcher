@@ -61,13 +61,13 @@ Streamlit-based UI that:
 
 Run the backend locally:
 
-```bash
+
 uvicorn app:app --reload
 
-### Backend will be available at:
+## Backend will be available at:
 http://localhost:8000
 
-### Interactive API documentation:
+## Interactive API documentation:
 http://localhost:8000/docs
 
 ## Frontend (Streamlit UI)
@@ -78,11 +78,11 @@ http://localhost:8501
 
 ### Running with Docker (Backend Only)
 
-Build the Docker image:
+### Build the Docker image:
 
 docker build -t resume-matcher-backend .
 
-Run the container:
+### Run the container:
 
 docker run -p 8000:8000 resume-matcher-backend
 
@@ -94,13 +94,13 @@ http://localhost:8000
 ## What I Learned
 - Working with transformer-based semantic similarity models
 
--Designing explainable AI outputs instead of black-box scores
+- Designing explainable AI outputs instead of black-box scores
 
--Handling real-world dependency conflicts in ML projects
+- Handling real-world dependency conflicts in ML projects
 
--Dockerizing ML applications for reproducible deployment
+- Dockerizing ML applications for reproducible deployment
 
--Building clean, recruiter-facing user interfaces
+- Building clean, recruiter-facing user interfaces
 
 ## Closing Note
 
